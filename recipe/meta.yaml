@@ -23,7 +23,7 @@ requirements:
     - {{ compiler('cxx') }}
     - meson
     - ninja
-    - pkg-config
+    - pkgconf
     - xz-tools
   host:
     - expat
@@ -44,7 +44,7 @@ requirements:
 
 test:
   requires:
-    - pkg-config
+    - pkgconf
     # The packages are below are
     # needed for the pkg-config invocations below
     - expat
